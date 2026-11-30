@@ -8,7 +8,7 @@ tags:
   - song
   - coming_home
 date: 2019-03-07T08:05:12.000Z
-description: The 'chains' mentioned in this song refers to an part of the ship on either side of the hull, also called "chain-wales" or "channels". The man 'heaving the lead' is dropping a weighted line overboard to measure the depth of the water.
+description: The 'chains' mentioned in this song refers to a part of the ship on either side of the hull, also called "chain-wales" or "channels". The man 'heaving the lead' is dropping a weighted line overboard to measure the depth of the water.
 ---
 And now my lads be of good cheer\
 For the Irish coast will soon draw near\
