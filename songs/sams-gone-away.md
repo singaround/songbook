@@ -10,7 +10,7 @@ tags:
   - more_chorus_than_verse
   - African_or_African-American_origin
   - LGBTQ_plus
-description: 
+description: Traditional song, with some ideas for verses borrowed from singers at the [Castle Tap](https://thecastletap.co.uk/) shanty session in Reading
 ---
 I wish I was a cabin boy, aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***\
@@ -22,39 +22,27 @@ Sam's gone away, aboard a Man O'War\
 Pretty work, brave boys, Pretty work, I say\
 Sam's gone away, aboard a Man O'War***
 
-I wish I was the Bosun aboard a Man O'War\
+I wish I was the bosun aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***\
 I wish I was the Bosun aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***
 
 > ***Pretty work, brave boys...***
 
-I wish I was the Midshipman aboard a Man O'War\
-***Sam\'s gone away, aboard a Man O'War***\
-I wish I was...
-
-> ***Pretty work, brave boys...***
-
-I wish I was the Captain, aboard a Man O'War\
+I wish I was the sailor lass aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***\
-I wish I was...
+I wish I was the Bosun aboard a Man O'War\
+***Sam's gone away, aboard a Man O'War***
 
-> ***Pretty work, brave boys...***
+Try some of these or add your own:
 
-I wish I was the Admiral aboard a Man O'War\
-***Sam's gone away, aboard a Man O'War***\
-I wish I was...
-
-> ***Pretty work, brave boys...***
-
-I wish I was a sailor lass aboard a Man O'War\
-***Sam's gone away, aboard a Man O'War***\
-I wish I was...
-
-> ***Pretty work, brave boys...***
-
-🔷I wish I was aboard a man, aboard a Man O'War\
-***Sam's gone away, aboard a Man O'War***\
-I wish I was...
-
-> ***Pretty work, brave boys...***
+ - Midshipman
+ - Captain
+ - Admiral
+ - Commodore
+ - Gunner
+ - Shantyman
+ - Ship's cat
+ - Ship's rat
+ - Parrot
+ - Aboard a man
