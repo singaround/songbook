@@ -24,14 +24,14 @@ Sam's gone away, aboard a Man O'War***
 
 I wish I was the bosun aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***\
-I wish I was the Bosun aboard a Man O'War\
+I wish I was the bosun aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***
 
 > ***Pretty work, brave boys...***
 
 I wish I was the sailor lass aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***\
-I wish I was the Bosun aboard a Man O'War\
+I wish I was the sailor lass  aboard a Man O'War\
 ***Sam's gone away, aboard a Man O'War***
 
 Try some of these or add your own:
