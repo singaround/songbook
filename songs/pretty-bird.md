@@ -10,7 +10,7 @@ tags:
   - song
   - LGBTQ_plus
 date: 2025-04-04T08:05:12.000Z
-description: Song temporarily added to the songbook, to try singing at the August session.
+description: This was written in response to songs in which sailors' female partners are depicted as passive objects, and the subject of innuendo from their crewmates.
 ---
 I signed aboard a clipper ship\
 To sail the ocean blue\
@@ -55,6 +55,6 @@ I ain't got no wife\
 But there's a strong and handsome man -\
 With him I spend my life\
 He's the one I dream of\
-When I sail the sail the ocean blue\
+When I sail the ocean blue\
 And when we get back home again\
 I'll give him one from you!**
