@@ -61,7 +61,7 @@ Signed on a big ship, went a-whaling\
 
 If ever I get back, she says we'll marry\
 ***Way, hey, bully in the alley***\
-Have six kids and live in Shinbone Alley\
+Adopt six kids and live in Shinbone Alley\
 ***Bully down in Shinbone Al***
 
 > ***So help me Bob, I'm bully in the alley...***
