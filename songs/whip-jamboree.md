@@ -15,7 +15,7 @@ For the Irish coast will soon draw near\
 And we'll set a course for the old Cape Clear\
 ***Jenny get your oatcakes done***
 
-***Whip jamboree, whip jamboree\
+>***Whip jamboree, whip jamboree\
 Oh you pig-tailed sailor hanging down behind\
 Whip jamboree, whip jamboree\
 Jenny get your oatcakes done***
@@ -32,7 +32,7 @@ No more salt beef or weevily bread\
 A man in the chains for to heave the lead\
 ***Jenny get your oatcakes done***
 
-***Whip jamboree, whip jamboree\
+>***Whip jamboree, whip jamboree\
 Oh you pig-tailed sailor hanging down behind\
 Whip jamboree, whip jamboree\
 Jenny get your oatcakes done***
