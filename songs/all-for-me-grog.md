@@ -49,7 +49,7 @@ And the springs are looking out for better weather
 
 > ***And it's all for me grog, me jolly, jolly grog...***
 
-Where is my wife, my nogging nogging wife\
+Where is my wife, my nogging nogging wife?\
 ***She's all gone for beer and tobacco***\
 You see her patience it ran out\
 And now she's kicked me out\
@@ -57,7 +57,7 @@ And I'm sure she's looking out for better weather
 
 > ***And it's all for me grog, me jolly, jolly grog...***
 
-Where is my Mum, my nogging nogging Mum\
+Where is my Mum, my nogging nogging Mum?\
 ***She's stole all my beer and tobacco***\
 Cos she's even worse than me\
 So I've put back out to sea\
