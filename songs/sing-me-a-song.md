@@ -12,7 +12,7 @@ tags:
   - musically_melancholy
   - childhood
 date: 2019-03-07T08:05:12.000Z
-description: This shares a tune with [The Skye Boat Song](https://www.auntieshanty.org/songs/the-skye-boat-song/)
+description: This shares a tune with [The Skye Boat Song](https://www.auntieshanty.org/songs/the-skye-boat-song/). Singers are encouraged to adapt the words as they wish, for example to 'a lass that is gone', or 'a child that is gone'!
 ---
 >***Sing me a song of a lad that is gone,
 Say, could that lad be I?
