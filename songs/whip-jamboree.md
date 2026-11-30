@@ -25,7 +25,7 @@ We'll be off Holyhead by tomorrow night\
 And we'll steer a course for the Old Rock Light\
 ***Jenny get your oatcakes done***
 
-***Whip jamboree, whip jamboree...***
+>***Whip jamboree, whip jamboree...***
 
 And now m'lads we're off Holyhead\
 No more salt beef or weevily bread\
@@ -42,9 +42,11 @@ All hammocks lashed and sea-chests locked\
 We'll haul her into Waterloo Dock\
 ***Jenny get your oatcakes done***
 
-***Whip Jamboree, whip jamboree...***
+>***Whip Jamboree, whip jamboree...***
 
 And now my lads we're all in dock\
 We'll be off to Dan Lowry's on the spot\
 And there we'll sup from a **big pint pot!**\
 ***Jenny get your oatcakes done***
+
+>***Whip Jamboree, whip jamboree...***
