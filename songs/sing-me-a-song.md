@@ -1,6 +1,6 @@
 ---
 templateKey: song
-title: Sing me a song of a lad that is gone
+title: Sing Me a Song of a Lad that is Gone
 published: true
 wordsBy: Robert Louis Stevenson
 tuneBy: Traditional
