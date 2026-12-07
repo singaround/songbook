@@ -39,7 +39,7 @@ And them we must obey,\
 Expecting every moment for to get cast away.
 
 But when the wars are over, there'll be peace on every shore,\
-We'll return to our wives and our families, and the girls that we adore.\
-We'll drink out liquor merrily,\
+We'll return to our wives and our families, and the ones that we adore.\
+We'll drink our liquor merrily,\
 And spend our money free,\
 And when the money is all gone - we'll boldly go to sea.
