@@ -25,9 +25,9 @@ description: >-
 
 
 ---
-<span style="color:green">“Oh, where have you been, my long, long love,\
-These seven years and more?”\
-“I've come to seek my former vows\
+<span style="color:purple">“Oh, where have you been, my long, long love,\
+These seven years and more?”</span>\
+<span style="color:green">“I've come to seek my former vows\
 You granted me before.”</span>
 
 <span style="color:purple">“Oh, hold your tongue of your former vows,\
@@ -38,17 +38,17 @@ For I am become a wife.”</span>
 <span style="color:green">He turned him right and round about,\
 And a salt tear blint his eye:\
 “I never would have trodden on Irish ground,\
-Had it not been for the love of thee.”</span>
+Had it not been for the love of thee.</span>
 
-<span style="color:purple">“I might have had a king's daughter,\
+<span style="color:green">“I might have had a king's daughter,\
 Far beyond the sea;\
 I might have had a king's daughter,\
 Had it not been for the love of thee.”</span>
 
-<span style="color:green">“If you might have had a king's daughter,\
+<span style="color:purple">“If you might have had a king's daughter,\
 You have yourself to blame;\
 You should have taken your king's daughter,\
-Your journey’s been in vain.”
+Your journey’s been in vain.</span>
 
 <span style="color:purple">“If I was to leave my husband dear,\
 And my two babes also,\
@@ -81,7 +81,7 @@ Until she espied his cloven foot,\
 And she wept most bitterly.</span>
 
 <span style="color:green">“Oh, hold your tongue of your weeping,” said he,\
-“Of your weeping now let me be;
+“Of your weeping now let me be;\
 And I’ll show you how the lilies grow\
 On the banks of Italy.”</span>
 
