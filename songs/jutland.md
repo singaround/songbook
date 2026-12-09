@@ -24,12 +24,12 @@ description: >-
   were three of the British battleships which were lost. This song can be found
   on the album, and Les has kindly given us permission to reproduce the lyrics here.
 ---
-<span style="color:blue">Blue: voice 1</span>\
+<span style="color:#0c0861">Blue: voice 1</span>\
 <span style="color:green">Green: voice 2</span>\
 <span style="color:purple">Purple: both</span>
 
-<span style="color:blue">Where are you goin' my Billy-O?</span>\
-<span style="color:blue">Where are you goin' my Billy-O?</span>\
+<span style="color:#0c0861">Where are you goin' my Billy-O?</span>\
+<span style="color:#0c0861">Where are you goin' my Billy-O?</span>\
 <span style="color:green">I'm joining a ship in Scapa Flow,</span>\
 <span style="color:green">That's where I'm going my Nancy</span>
 
@@ -38,13 +38,13 @@ description: >-
 <span style="color:green">She's bristling with guns and ready to go</span>\
 <span style="color:green">To sail to glory with Jellicoe</span>
 
-<span style="color:blue">But where is "Queen Mary"?</span> <span style="color:purple">Gone Now!</span>\
-<span style="color:blue">And where is the glory?</span> <span style="color:purple">Gone Now!</span>\
-<span style="color:blue">And six thousand sailors,</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">But where is "Queen Mary"?</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">And where is the glory?</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">And six thousand sailors,</span> <span style="color:purple">Gone Now!</span>\
 <span style="color:purple">They have gone to the bottom at Jutland.</span>
 
-<span style="color:blue">Where are you goin' my Rodney-O?</span>\
-<span style="color:blue">Where are you goin' my Rodney-O?</span>\
+<span style="color:#0c0861">Where are you goin' my Rodney-O?</span>\
+<span style="color:#0c0861">Where are you goin' my Rodney-O?</span>\
 <span style="color:green">I'm joining a ship in Scapa Flow,</span>\
 <span style="color:green">That's where I'm going my Nancy</span>
 
@@ -53,13 +53,13 @@ description: >-
 <span style="color:green">She's bristling with guns and ready to go</span>\
 <span style="color:green">To sail to glory with Jellicoe</span>
 
-<span style="color:blue">But where is "Invincible"?</span> <span style="color:purple">Gone Now!</span>\
-<span style="color:blue">And where is the glory?</span> <span style="color:purple">Gone Now!</span>\
-<span style="color:blue">And six thousand sailors,</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">But where is "Invincible"?</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">And where is the glory?</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">And six thousand sailors,</span> <span style="color:purple">Gone Now!</span>\
 <span style="color:purple">They have gone to the bottom at Jutland.</span>
 
-<span style="color:blue">Where are you goin' my Johnny-O?</span>\
-<span style="color:blue">Where are you goin' my Johnny-O?</span>\
+<span style="color:#0c0861">Where are you goin' my Johnny-O?</span>\
+<span style="color:#0c0861">Where are you goin' my Johnny-O?</span>\
 <span style="color:green">I'm joining a ship in Scapa Flow,</span>\
 <span style="color:green">That's where I'm going my Nancy</span>
 
@@ -68,7 +68,7 @@ description: >-
 <span style="color:green">She's bristling with guns and ready to go</span>\
 <span style="color:green">To sail to glory with Jellicoe</span>
 
-<span style="color:blue">But where is the "Black Prince"?</span> <span style="color:purple">Gone Now!</span>\
-<span style="color:blue">And where is the glory?</span> <span style="color:purple">Gone Now!</span>\
-<span style="color:blue">And six thousand sailors,</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">But where is the "Black Prince"?</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">And where is the glory?</span> <span style="color:purple">Gone Now!</span>\
+<span style="color:#0c0861">And six thousand sailors,</span> <span style="color:purple">Gone Now!</span>\
 <span style="color:purple">They have gone to the bottom at Jutland.</span>
