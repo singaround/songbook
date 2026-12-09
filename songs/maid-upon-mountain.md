@@ -20,7 +20,7 @@ description: Written as part of an '[Access Folk](https://accessfolk.sites.sheff
 ---
 
 <span style="color:green">Green: voice 1</span>\
-<span style="color:blue">Blue: voice 2</span>\
+<span style="color:#0c0861">Blue: voice 2</span>\
 <span style="color:purple">Purple: both</span>
 
 
