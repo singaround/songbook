@@ -20,8 +20,8 @@ description: Written as part of an '[Access Folk](https://accessfolk.sites.sheff
 ---
 
 <span style="color:green">Green: voice 1</span>\
-<span style="color:#0c0861">Blue: voice 2</span>\
-<span style="color:purple">Purple: both</span>
+<span style="color:purple">Purple: voice 2</span>\
+<span style="color:#0c0861">Blue: both</span>
 
 
 <span style="color:green">In my bag there is a knot\
@@ -36,7 +36,7 @@ Blow this old world away</span>
 >***Or unknot a hurricane\
 To blow this world away***
 
-<span style="color:blue">What brings you to this sad place\
+<span style="color:purple">What brings you to this sad place\
 O Maid upon the mountain?</span>\
 <span style="color:green">I have come to *wind* the wind\
 In knots upon a string\
@@ -48,7 +48,7 @@ Or storm in the unwinding</span>
 >***Gentle breeze or flowing gale\
 To blow this world away***
 
-<span style="color:blue">I will carve an Irish flute\
+<span style="color:purple">I will carve an Irish flute\
 To take the breath of sailors\
 Sound the airs through tropic air\
 A thousand miles away\
@@ -60,13 +60,13 @@ Who travel far from home</span>
 >***Fill the lungs of sailor men\
 To blow this world away***
 
-<span style="color:purple">We have always plied this trade\
+<span style="color:#0c0861">We have always plied this trade\
 We maids upon the mountain\
 We have always tied these knots\
 To hold the winter gales</span>
 <span style="color:green">Have you ever wondered why\
 Some sails fill when seas are still?</span>\
-<span style="color:purple">We weave knots of power\
+<span style="color:#0c0861">We weave knots of power\
 And we weave them with the wind</span>
 
 >***We weave knots of power\
